@@ -22,9 +22,9 @@
 
 | 组件 | 在哪 | 干什么 |
 | --- | --- | --- |
-| **zcloud** | 云端 | 智能家居、互联网直播、app入口 |
-| **zedge** | 边端 | 设备建模、通道管理、录像编排、鉴权、REST API（Go） |
-| **zdevice** | 设备 | GB28181、ONVIF 摄像机、自研 IPC、边缘传感器、SoC统一封装与抽象、图像智能统一封装与抽象 |
+| **zcloud-server** | 云端 | 智能家居、互联网直播、app入口 |
+| **zweb-server** | 边端 | 设备建模、通道管理、录像编排、鉴权、REST API（Go） |
+| **zsmart-device** | 设备 | GB28181、ONVIF 摄像机、自研 IPC、边缘传感器、SoC统一封装与抽象、图像智能统一封装与抽象 |
 | **zmedia-fusion** | 云、边、端共用 | ZMS 流媒体分发、ZCS 录像存储 |
 | **zclient** | 桌面端 | Windows/Linux 桌面客户端，预览 / 回放 / 云台 |
 
