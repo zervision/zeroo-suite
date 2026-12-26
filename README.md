@@ -33,3 +33,7 @@ zeroo vision 是一套视频物联（摄像头 + AI）云边端套件：设备�
 3. 浏览器打开平台页面，或者用 [zclient](https://github.com/zervision/zclient) 登录，就能预览、云台、回放。
 
 链路是：设备（zsmart-device 或 GB28181 / ONVIF 摄像机）→ 边缘（zweb-server + zmedia-fusion）→ 云端（zcloud-server）→ 客户端（zclient 或浏览器）。每个仓库的 README 里都有编译、配置、运行的具体命令。
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。Copyright (c) 2026 chenqianwu (Zeroo Vision)。
